@@ -760,6 +760,7 @@ span {
   height: auto;
   border-radius: 0.5rem;
   object-fit: contain;
+  background-color: var(--color-bg-primary);
   transition: transform 150ms ease;
 }
 
